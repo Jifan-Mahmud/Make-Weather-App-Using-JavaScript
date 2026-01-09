@@ -1,8 +1,13 @@
-#One time each time project to start git
+#1.One time each time project to start git
 git init
 
-git add README.md
+#2.every time to add
+git add .
+
+#3.every time you commit
 git commit -m "first commit"
+
+
 git branch -M main
 git remote add origin https://github.com/Jifan-Mahmud/Make-Weather-App-Using-JavaScript.git
 git push -u origin main
